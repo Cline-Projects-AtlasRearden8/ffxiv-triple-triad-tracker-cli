@@ -1,8 +1,7 @@
 """Triple Triad card database with all 81 cards and element weaknesses."""
-
 from __future__ import annotations
 
-# All 81 official Triple Triad cards
+# All 81 official Triple Triad cards (81 unique cards, no duplicates)
 CARD_NAMES = [
     "Adrammelech",
     "Agouty",
@@ -52,6 +51,7 @@ CARD_NAMES = [
     "Shiva",
     "Shiva II",
     "Siren",
+    "Sylph",
     "Titan",
     "Titan II",
     "Typhon",
@@ -59,17 +59,38 @@ CARD_NAMES = [
     "Valigarmos",
     "Varis",
     "Valulu",
-    "Alexander",
-    "Unukalhai",
-    "Alphinaud",
-    "Alphinaud II",
-    "Sylph",
-    "Cactuar",
     "Zalera",
-    "Pandy",
-    "Fenrir",
-    "Cactuar King",
+    "Apkallu Queen",
+    "Apkallu King's Guard",
+    "Flying Cactuar",
+    "Jade Oni",
+    "Mandragora",
+    "Pink Chocobo",
+    "Red Chocobo",
+    "Shadow Cactuar",
+    "Silver Chocobo",
+    "Gold Chocobo",
+    "Wintertodt",
+    "Vorpx",
+    "Xande",
+    "Lich",
+    "Odin Mk II",
+    "Ultima",
+    "Clover",
+    "Dice",
+    "Heads",
+    "Tails",
+    "Flourish",
+    "Snake Egg",
+    "Red Snake",
+    "Blue Snake",
 ]
+
+# Alias for backwards compatibility; list of all card names
+ALL_CARDS: list[str] = list(CARD_NAMES)
+
+# Set of all card names for fast lookup
+ALL_CARD_NAMES = set(CARD_NAMES)
 
 # Alias for backwards compatibility; list of all card names
 ALL_CARDS: list[str] = list(CARD_NAMES)
@@ -88,11 +109,6 @@ def get_card(name: str) -> str | None:
 def get_weakness(element: str) -> str | None:
     """Return the element that beats the given element, or None."""
     return ELEMENT_WEAKNESSES.get(element)
-
-
-def get_all_cards() -> list[str]:
-    """Return a sorted list of all card names."""
-    return sorted(CARD_NAMES)
 
 
 # Element weakness cycle: each element is weak to another

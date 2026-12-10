@@ -6,16 +6,17 @@ Offline-first CLI for FFXIV players to log Triple Triad matches, track collected
 
 This tool helps FFXIV Triple Triad players track their card collection and match history without needing API keys, internet connectivity, or third-party websites. Data is stored locally in JSON/CSV format.
 
-Built by **Asdale Dynamics, LLC** for the FFXIV community.
+**Built by Asdale Dynamics, LLC for the FFXIV community.**
 
 ## Features
 
-- **Log matches**: Record opponent, your cards, opponent's cards, and match outcome (score 0-5)
-- **View collection**: See all 81 cards collected, with element information
-- **Match statistics**: Win/loss rates from your match history
-- **Offline-first**: No API keys, no account required, works entirely offline
-- **CSV/JSON export**: Export data to analyze in spreadsheets or other tools
-- **81-card database**: Complete Triple Triad card database with element weaknesses
+- **Log matches**: Record opponent, your cards, opponent's cards, and match outcome (score 0-5, where 5 = win, 0 = loss, 1-4 = partial/aborted)
+- **View collection**: See all 81 cards collected, with element weaknesses and match statistics
+- **Match statistics**: Win/loss rates from your match history, plus total matches played
+- **Offline-first**: No API keys, no account required, works entirely offline or offline-after-install
+- **CSV/JSON export**: Export collection and match data to analyze in spreadsheets or other tools
+- **81-card database**: Complete Triple Triad card database with element weaknesses and interaction cycle
+- **Data persistence**: Matches and collections saved locally as JSON/CSV files in your working directory
 
 ## Installation
 
@@ -64,11 +65,11 @@ triple-triad log-match --help
 
 ## Configuration
 
-No configuration needed. The tool stores data in `collection.json` and `matches.csv` in the current working directory by default.
+No configuration needed. The tool stores data in `collection.json` and `matches.csv` in the current working directory by default. Data is persistent across runs.
 
 ## License
 
-```
+```text
 MIT License
 
 Copyright (c) 2026 Asdale Dynamics, LLC
@@ -89,5 +90,5 @@ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
 AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Software.
 ```

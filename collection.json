@@ -1,0 +1,39 @@
+{
+  "player_name": "Player",
+  "collected_cards": [
+    {
+      "name": "Ifrit",
+      "element": null,
+      "obtained_via": null
+    },
+    {
+      "name": "Ramuh",
+      "element": null,
+      "obtained_via": null
+    },
+    {
+      "name": "Shiva",
+      "element": null,
+      "obtained_via": null
+    }
+  ],
+  "matches": [
+    {
+      "date": "2026-12-10T07:32:52.293004",
+      "opponent_name": "Test",
+      "opponent_server": "",
+      "my_cards": [
+        "Ifrit",
+        "Ramuh",
+        "Shiva"
+      ],
+      "opponent_cards": [
+        "Carbuncle",
+        "Ifrit",
+        "Shiva"
+      ],
+      "my_score": 5,
+      "notes": "Test session"
+    }
+  ]
+}
