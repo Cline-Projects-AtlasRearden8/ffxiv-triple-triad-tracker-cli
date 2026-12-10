@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "ffxiv-triple-triad-tracker-cli"
+version = "0.1.0"
+description = "Offline-first CLI for FFXIV Triple Triad card tracking"
+requires-python = ">=3.8"
+license = "MIT"
+dependencies = []
+
+[project.scripts]
+triple-triad = "ffxiv_tt_tracker.cli:main"
+
+[tool.pytest.settings]
+testpaths = ["tests"]
+python_functions = ["test_"]
